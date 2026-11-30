@@ -1,0 +1,265 @@
+{
+ "key": "ef31e924",
+ "stars": 0,
+ "contributions": 127,
+ "repos": 11,
+ "followers": 0,
+ "languages": [
+  [
+   "Python",
+   873278
+  ],
+  [
+   "JavaScript",
+   479097
+  ],
+  [
+   "TypeScript",
+   445346
+  ],
+  [
+   "CSS",
+   118050
+  ],
+  [
+   "HTML",
+   22038
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 4,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 28,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 30,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 10
+ },
+ "pins": [
+  {
+   "name": "ambusync",
+   "url": "https://github.com/pasaldo/ambusync",
+   "text": "AmbuSync: evolución del prototipo académico de coordinación prehospitalaria y gestión de triaje.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "coop-anything",
+   "url": "https://github.com/pasaldo/coop-anything",
+   "text": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "coop-anything",
+   "url": "https://github.com/cranebeaker/coop-anything",
+   "text": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.",
+   "fork": false,
+   "stars": 2230,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "HardTrust",
+   "url": "https://github.com/pasaldo/HardTrust",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "pasaldo",
+   "url": "https://github.com/pasaldo/pasaldo",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ambusync",
+   "url": "https://github.com/pasaldo/ambusync",
+   "text": "AmbuSync: evolución del prototipo académico de coordinación prehospitalaria y gestión de triaje.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "coop-anything",
+   "url": "https://github.com/pasaldo/coop-anything",
+   "text": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "HardTrust",
+   "url": "https://github.com/pasaldo/HardTrust",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Fia",
+   "url": "https://github.com/pasaldo/Fia",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Casing_Mode",
+   "url": "https://github.com/pasaldo/Casing_Mode",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "programa-mods",
+   "url": "https://github.com/pasaldo/programa-mods",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Paydayupdate",
+   "url": "https://github.com/pasaldo/Paydayupdate",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "CalidadV",
+   "url": "https://github.com/pasaldo/CalidadV",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Proyecto-Smart-Calories",
+   "url": "https://github.com/pasaldo/Proyecto-Smart-Calories",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "contador-mati",
+   "url": "https://github.com/pasaldo/contador-mati",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}

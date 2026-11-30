@@ -8,9 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/pasaldo/ambusync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ambusync-dark.svg"><img src="assets/project-ambusync-light.svg" width="49%" alt="ambusync"></picture></a>&nbsp;<a href="https://github.com/pasaldo/HardTrust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hardtrust-dark.svg"><img src="assets/project-hardtrust-light.svg" width="49%" alt="HardTrust"></picture></a>
+<a href="https://github.com/pasaldo/ambusync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ambusync-dark.svg"><img src="assets/project-ambusync-light.svg" width="49%" alt="ambusync"></picture></a>&nbsp;<a href="https://github.com/pasaldo/coop-anything"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-coop-anything-dark.svg"><img src="assets/project-coop-anything-light.svg" width="49%" alt="coop-anything"></picture></a>
 
-<a href="https://github.com/pasaldo/Fia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fia-dark.svg"><img src="assets/project-fia-light.svg" width="49%" alt="Fia"></picture></a>&nbsp;<a href="https://github.com/pasaldo/Casing_Mode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-casing-mode-dark.svg"><img src="assets/project-casing-mode-light.svg" width="49%" alt="Casing_Mode"></picture></a>
+<a href="https://github.com/cranebeaker/coop-anything"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-coop-anything-dark.svg"><img src="assets/project-coop-anything-light.svg" width="49%" alt="coop-anything"></picture></a>&nbsp;<a href="https://github.com/pasaldo/HardTrust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hardtrust-dark.svg"><img src="assets/project-hardtrust-light.svg" width="49%" alt="HardTrust"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
