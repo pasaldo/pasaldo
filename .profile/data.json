@@ -1,13 +1,13 @@
 {
- "key": "b25aad71",
+ "key": "ed627692",
  "stars": 0,
- "contributions": 144,
- "repos": 15,
+ "contributions": 146,
+ "repos": 16,
  "followers": 0,
  "languages": [
   [
    "Python",
-   947801
+   949992
   ],
   [
    "JavaScript",
@@ -23,7 +23,7 @@
   ],
   [
    "QML",
-   159550
+   162316
   ],
   [
    "HTML",
@@ -107,7 +107,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 20,
     "today": true
    },
@@ -120,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 10
  },
  "pins": [
@@ -162,6 +162,15 @@
   }
  ],
  "all": [
+  {
+   "name": "ii-zuno-music-bar",
+   "url": "https://github.com/pasaldo/ii-zuno-music-bar",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
   {
    "name": "ii-keepass-bar",
    "url": "https://github.com/pasaldo/ii-keepass-bar",
