@@ -1,13 +1,13 @@
 {
- "key": "b69ed746",
+ "key": "1c7fbe25",
  "stars": 0,
- "contributions": 146,
- "repos": 16,
+ "contributions": 149,
+ "repos": 17,
  "followers": 0,
  "languages": [
   [
    "Python",
-   949992
+   953330
   ],
   [
    "JavaScript",
@@ -23,11 +23,15 @@
   ],
   [
    "QML",
-   164025
+   215792
   ],
   [
    "HTML",
    22038
+  ],
+  [
+   "Lua",
+   323
   ]
  ],
  "days": [
@@ -112,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 10
  },
  "pins": [
@@ -166,6 +174,15 @@
   }
  ],
  "all": [
+  {
+   "name": "ii-launcher",
+   "url": "https://github.com/pasaldo/ii-launcher",
+   "text": "An adjust version of app launcher of 4 end dotfiles hyprland",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
   {
    "name": "ii-zuno-music-bar",
    "url": "https://github.com/pasaldo/ii-zuno-music-bar",
