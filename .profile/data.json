@@ -1,5 +1,5 @@
 {
- "key": "b53af4fb",
+ "key": "3dd08858",
  "stars": 0,
  "contributions": 160,
  "repos": 20,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -151,7 +155,7 @@
    "url": "https://github.com/cranebeaker/coop-anything",
    "text": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.",
    "fork": false,
-   "stars": 2374,
+   "stars": 2376,
    "language": "Python",
    "topics": []
   },
