@@ -1,13 +1,13 @@
 {
- "key": "2068e55",
+ "key": "8b129f78",
  "stars": 0,
- "contributions": 164,
- "repos": 21,
+ "contributions": 171,
+ "repos": 22,
  "followers": 0,
  "languages": [
   [
    "Python",
-   1010992
+   1026415
   ],
   [
    "JavaScript",
@@ -131,11 +131,15 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 11,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -182,6 +186,15 @@
   }
  ],
  "all": [
+  {
+   "name": "Guia-paso-a-paso-Linux",
+   "url": "https://github.com/pasaldo/Guia-paso-a-paso-Linux",
+   "text": "esta es mi guia paso a paso para montrar una distro linux con programas necesarios para cada categoria esencial y customizaciones generales para cada apartado.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
   {
    "name": "quickshell-functions-web-search-integration",
    "url": "https://github.com/pasaldo/quickshell-functions-web-search-integration",
