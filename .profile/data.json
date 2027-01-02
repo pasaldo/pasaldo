@@ -1,13 +1,13 @@
 {
- "key": "ec7a2c30",
+ "key": "70761a5d",
  "stars": 0,
- "contributions": 171,
- "repos": 22,
+ "contributions": 183,
+ "repos": 23,
  "followers": 0,
  "languages": [
   [
    "Python",
-   1026415
+   1046325
   ],
   [
    "JavaScript",
@@ -23,7 +23,7 @@
   ],
   [
    "QML",
-   233789
+   241528
   ],
   [
    "HTML",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 11,
+    "c": 15,
     "day": 31,
     "today": false
    },
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 8,
     "day": 2,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 10
  },
  "pins": [
@@ -175,7 +175,7 @@
    "url": "https://github.com/cranebeaker/coop-anything",
    "text": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.",
    "fork": false,
-   "stars": 2393,
+   "stars": 2394,
    "language": "Python",
    "topics": []
   },
@@ -191,6 +191,15 @@
  ],
  "all": [
   {
+   "name": "ii-komikku-tab",
+   "url": "https://github.com/pasaldo/ii-komikku-tab",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "Guia-paso-a-paso-Linux",
    "url": "https://github.com/pasaldo/Guia-paso-a-paso-Linux",
    "text": "esta es mi guia paso a paso para montrar una distro linux con programas necesarios para cada categoria esencial y customizaciones generales para cada apartado.",
@@ -202,11 +211,20 @@
   {
    "name": "quickshell-functions-web-search-integration",
    "url": "https://github.com/pasaldo/quickshell-functions-web-search-integration",
-   "text": "",
+   "text": "Implementacion de las herramitas 'tool' de Illogical-impulse para modelos openAI / ollama",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "hyprland",
+    "hyprland-config",
+    "illogical-impulse",
+    "local-llm",
+    "ollama",
+    "openai",
+    "openai-api",
+    "quickshell"
+   ]
   },
   {
    "name": "ollama-web-search-integration",
